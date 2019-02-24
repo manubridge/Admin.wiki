@@ -10,11 +10,13 @@
 - funding model / investors 
      - subscription model, 6 months locked in 
      - initially free for manufacturers (then commission add)
+
 **TO DO**
 - create certification criteria (nico, katie) 
 - interview 3 manufacturers (lindsey, val) 
 - flesh out how algorithm will work (platon, nico)
 - outline features for the website + design (Katie) 
+
 **BEFORE BASES GOALS**
 - design website 
 - compile list of needs from manufacturers 
